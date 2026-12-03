@@ -22,7 +22,7 @@ Build a unified MCP server supporting both stdio (Claude Desktop local) and SSE 
 
 **Remote access (Tower):**
 - Tailscale Funnel: `tailscale funnel --bg 8090`
-- Public HTTPS URL: `https://nitro.ts.net/mcp`
+- Public HTTPS URL: `https://<device>.<tailnet>.ts.net/mcp`
 - Claude connects via URL + token
 
 ## Implementation Steps
