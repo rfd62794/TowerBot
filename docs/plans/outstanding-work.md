@@ -23,7 +23,7 @@
 - [ ] **GitHub Issues tools** - 4 tools via GraphQL (`create_issue`, `list_issues`, `update_issue`, `add_to_project`)
 - [ ] **ContentPipeline as MCP Tower service** - Wrap ContentEngine as FastMCP endpoints, NSSM service
 - [ ] **OneDrive folder watching** - `check_video_folder`, queue new videos to ContentPipeline
-- [ ] **Custom Playwright MCP server** - `PlaywrightBase`, `TeleseroTools`, `ItchioTools` extensions, per-site `storageState` JSON, NSSM service: `PrivybotPlaywright`
+- [ ] **Custom Playwright MCP server** - `PlaywrightBase`, `ItchioTools` extensions, per-site `storageState` JSON, NSSM service: `PrivybotPlaywright`
 - [ ] **rfditservices.com WordPress tools** - Separate Application Password needed from site admin
 - [ ] **Dev.to publishing tools** - httpx, REST API, no Playwright
 
@@ -98,7 +98,7 @@
 
 ### Not Implemented
 - [ ] SSE transport with JWT auth (Tower deployment)
-- [ ] Tailscale Funnel for remote access (https://nitro.ts.net/mcp)
+- [ ] Tailscale Funnel for remote access (https://<device>.<tailnet>.ts.net/mcp)
 - [ ] /mcp_token Telegram command
 - [ ] Claude Desktop config in README
 
